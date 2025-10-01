@@ -1,0 +1,376 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2299.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;div id="dragdrop-container" style="position:relative; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; max-width:100%; margin:0 auto; padding:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2 style="text-align:center; margin-bottom:14px; color:#222; font-weight:600;"&gt;Relaciona conceptos - Salud y ADN&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div id="main-grid" style="display:grid; grid-template-columns: 1fr 260px; gap:24px; align-items:start;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="left-col"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div id="statements" style="display:flex; flex-direction:column; gap:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="statement" data-answer="Genética"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="stmt-text"&gt;El estudio del ADN pertenece a la rama de la&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="dropzone" aria-label="soltar 1"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="statement" data-answer="Célula"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="stmt-text"&gt;El ADN se encuentra dentro del núcleo de la&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="dropzone" aria-label="soltar 2"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="statement" data-answer="Proteínas"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="stmt-text"&gt;El ADN contiene la información para producir&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="dropzone" aria-label="soltar 3"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="statement" data-answer="Mutación"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="stmt-text"&gt;Un cambio en la secuencia del ADN se llama&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="dropzone" aria-label="soltar 4"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="statement" data-answer="Herencia"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="stmt-text"&gt;El ADN se transmite de padres a hijos por la&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="dropzone" aria-label="soltar 5"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="statement" data-answer="Genoma"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="stmt-text"&gt;El conjunto completo del ADN en un organismo se llama&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="dropzone" aria-label="soltar 6"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="concepts-col" style="display:flex; flex-direction:column; gap:12px; align-items:stretch;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div id="concepts" aria-hidden="false" style="display:flex; flex-direction:column; gap:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Usamos divs (más confiables en embeds) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="concept-btn" role="button" tabindex="0" draggable="true" data-value="Genética"&gt;Genética&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="concept-btn" role="button" tabindex="0" draggable="true" data-value="Célula"&gt;Célula&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="concept-btn" role="button" tabindex="0" draggable="true" data-value="Proteínas"&gt;Proteínas&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="concept-btn" role="button" tabindex="0" draggable="true" data-value="Mutación"&gt;Mutación&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="concept-btn" role="button" tabindex="0" draggable="true" data-value="Herencia"&gt;Herencia&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="concept-btn" role="button" tabindex="0" draggable="true" data-value="Genoma"&gt;Genoma&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div style="display:flex; gap:12px; justify-content:center; margin-top:20px; flex-wrap:wrap;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button id="validate" class="action-btn" style="background:#ffd916; border:none; padding:10px 18px; border-radius:10px; font-weight:700; cursor:pointer;"&gt;Validar&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button id="reset" class="action-btn" style="background:#efefef; border:none; padding:10px 18px; border-radius:10px; cursor:pointer;"&gt;Reiniciar&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div id="confetti-layer" style="pointer-events:none; position:absolute; inset:0; overflow:hidden;"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#dragdrop-container, #dragdrop-container * { box-sizing: border-box; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#statements .statement {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:grid;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>grid-template-columns: 1fr 260px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#fafafa;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:1px solid #eee;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>min-height:62px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 1px 4px rgba(0,0,0,0.04);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.stmt-text { color:#222; font-size:clamp(14px, 1.6vw, 15px); line-height:1.25; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dropzone {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:46px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:2px dashed #cfcfcf;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#fff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow:hidden;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#concepts { padding:6px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.concept-btn {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>white-space:nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow:hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-overflow:ellipsis;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>min-height:46px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:10px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#405cff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:#fff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:15px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor:grab;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 3px 8px rgba(64,92,255,0.12);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: transform .12s ease, box-shadow .12s ease, background .12s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>-webkit-user-drag: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>touch-action: none;<span class="Apple-converted-space">      </span>/* importante para pointer events */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>user-select: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.concept-btn:active { cursor:grabbing; transform:scale(.995); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.concept-btn:hover { transform:translateY(-2px); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.concept-btn.correct { background:#4caf50 !important; color:#fff; box-shadow:none; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.concept-btn.incorrect { background:#f44336 !important; color:#fff; box-shadow:none; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.concept-btn.selected { outline:4px solid rgba(255,217,22,0.22); transform:scale(1.02); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* clone visual (durante pointer-drag) */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.drag-clone { box-shadow: 0 8px 22px rgba(0,0,0,0.12); border-radius:10px; opacity:0.98; transform-origin:center; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.action-btn { font-weight:600; border-radius:10px; padding:10px 16px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media (max-width:700px) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>#main-grid { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>#statements .statement { grid-template-columns: 1fr; gap:10px; align-items:flex-start; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.dropzone { width:100%; margin-top:6px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>#concepts-col { order:2; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">(function(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const DEBUG = true;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const container = document.getElementById('dragdrop-container');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const conceptArea = document.getElementById('concepts');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const draggables = Array.from(document.querySelectorAll('.concept-btn'));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const dropzones = Array.from(document.querySelectorAll('.dropzone'));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const statements = Array.from(document.querySelectorAll('.statement'));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const validateBtn = document.getElementById('validate');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const resetBtn = document.getElementById('reset');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const confettiLayer = document.getElementById('confetti-layer');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (DEBUG) console.log('DragDrop script loaded', { inIframe: window.self !== window.top });</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const originalOrder = draggables.map(b =&gt; b.dataset.value);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const isTouch = () =&gt; ('ontouchstart' in window) || navigator.maxTouchPoints &gt; 0;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// --- native drag support (desktop)</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let dragged = null;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>draggables.forEach(btn =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.addEventListener('dragstart', e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>dragged = btn;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// keep visual color while dragging</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btn.style.background = '#405cff';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>setTimeout(() =&gt; btn.style.display = 'none', 0);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (DEBUG) console.log('dragstart', btn.dataset.value);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.addEventListener('dragend', e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (dragged) dragged.style.display = 'inline-flex';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>dragged = null;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (DEBUG) console.log('dragend');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// small click/tap selection for touch fallback</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.addEventListener('click', e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!isTouch()) return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const already = btn.classList.contains('selected');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.querySelectorAll('.concept-btn.selected').forEach(x =&gt; x.classList.remove('selected'));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!already) btn.classList.add('selected');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>else btn.classList.remove('selected');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// --- place helper</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function placeButtonInZone(btn, zone) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (!btn || !zone) return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const existing = zone.querySelector('.concept-btn');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (existing &amp;&amp; existing !== btn) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>conceptArea.appendChild(existing);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>existing.classList.remove('correct','incorrect','selected');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>zone.appendChild(btn);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.style.display = 'inline-flex';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.classList.remove('selected');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// drag/drop via native API on dropzones</p>
+<p class="p1"><span class="Apple-converted-space">  </span>dropzones.forEach(z =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>z.addEventListener('dragover', e =&gt; e.preventDefault());</p>
+<p class="p1"><span class="Apple-converted-space">    </span>z.addEventListener('drop', e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (dragged) placeButtonInZone(dragged, z);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>z.addEventListener('click', e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!isTouch()) return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const selected = document.querySelector('.concept-btn.selected');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (selected) placeButtonInZone(selected, z);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// tap on placed item to send back to list (útil en móvil)</p>
+<p class="p1"><span class="Apple-converted-space">  </span>container.addEventListener('click', e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const target = e.target.closest('.concept-btn');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (!target) return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const parent = target.parentElement;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (parent &amp;&amp; parent.classList.contains('dropzone')) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>conceptArea.appendChild(target);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>target.classList.remove('correct','incorrect','selected');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// VALIDAR</p>
+<p class="p1"><span class="Apple-converted-space">  </span>validateBtn.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let correctCount = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>statements.forEach(stmt =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const expected = stmt.dataset.answer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const btn = stmt.querySelector('.dropzone .concept-btn');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (btn) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (btn.dataset.value === expected) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>btn.classList.add('correct'); btn.classList.remove('incorrect');</p>
+<p class="p1"><span class="Apple-converted-space">          </span>correctCount++;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>btn.classList.add('incorrect'); btn.classList.remove('correct');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const dz = stmt.querySelector('.dropzone');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>dz.classList.add('need-answer');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>dz.style.borderColor = '#f44336';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(()=&gt; dz.style.borderColor = '', 800);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (correctCount === statements.length) launchConfetti();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// REINICIAR</p>
+<p class="p1"><span class="Apple-converted-space">  </span>resetBtn.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>dropzones.forEach(z =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const btn = z.querySelector('.concept-btn');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (btn) conceptArea.appendChild(btn);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z.classList.remove('need-answer');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>originalOrder.forEach(val =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const btn = document.querySelector('.concept-btn[data-value="'+val+'"]');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (btn) { btn.classList.remove('correct','incorrect','selected'); conceptArea.appendChild(btn); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// efecto visual</p>
+<p class="p1"><span class="Apple-converted-space">    </span>conceptArea.style.transition = 'opacity .28s ease, transform .28s ease';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>conceptArea.style.opacity = '0.6';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>conceptArea.style.transform = 'translateY(-6px)';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>setTimeout(()=&gt; { conceptArea.style.opacity = ''; conceptArea.style.transform = ''; }, 260);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>shuffleButtons();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// --- Shuffle inicial</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function shuffleButtons() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const buttons = Array.from(conceptArea.children);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>for (let i = buttons.length - 1; i &gt; 0; i--) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const j = Math.floor(Math.random() * (i + 1));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>conceptArea.appendChild(buttons[j]);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>shuffleButtons();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// --- Confetti extendido ---</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function launchConfetti(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const times = 80;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const w = confettiLayer.clientWidth;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const h = confettiLayer.clientHeight;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>for (let i=0;i&lt;times;i++){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const el = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const size = 6 + Math.random()*10;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>el.style.position = 'absolute';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>el.style.left = (Math.random()*100) + '%';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>el.style.top = '-10px';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>el.style.width = size+'px';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>el.style.height = (size*0.6)+'px';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>el.style.background = ['#ffd916','#405cff','#4caf50'][Math.floor(Math.random()*3)];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>el.style.opacity = String(0.9 - Math.random()*0.5);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>el.style.borderRadius = '2px';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>el.style.pointerEvents = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>el.style.zIndex = 9999;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>confettiLayer.appendChild(el);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const destY = h + 60 + Math.random()*300;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const drift = (Math.random()*100 - 50);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>el.animate([</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ transform: `translateY(0px) rotate(${Math.random()*360}deg)`, opacity:1 },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ transform: `translateY(${destY}px) translateX(${drift}px) rotate(${Math.random()*1080}deg)`, opacity:0.2 }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>], {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>duration: 2500 + Math.random()*2000,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>easing: 'cubic-bezier(.2,.7,.2,1)'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>setTimeout(()=&gt; el.remove(), 5000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// --- 🔹 Pointer-events fallback (touch / mobile / when native DnD fails) ---</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function enablePointerDrag(btn) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let isDragging = false;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let clone = null;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let startRect = null;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let pointerId = null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.addEventListener('pointerdown', function(e){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// prefer pointer fallback en touch; si es mouse y no mobile, dejamos pasar al DnD nativo</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (e.pointerType === 'mouse' &amp;&amp; !isTouch()) return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>try { btn.setPointerCapture(e.pointerId); } catch(e){}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointerId = e.pointerId;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>isDragging = true;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>startRect = btn.getBoundingClientRect();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const containerRect = container.getBoundingClientRect();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// clone visible</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clone = btn.cloneNode(true);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clone.classList.add('drag-clone');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clone.style.position = 'absolute';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clone.style.left = (startRect.left - containerRect.left) + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clone.style.top = (startRect.top - containerRect.top) + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clone.style.width = startRect.width + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clone.style.height = startRect.height + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clone.style.zIndex = 99999;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clone.style.pointerEvents = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>container.appendChild(clone);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>btn.style.opacity = '0.4';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (DEBUG) console.log('pointerdown (fallback) on', btn.dataset.value);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>function onMove(ev){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!isDragging) return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const cr = container.getBoundingClientRect();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clone.style.left = (ev.clientX - cr.left - startRect.width/2) + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clone.style.top = (ev.clientY - cr.top - startRect.height/2) + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>function finish(ev){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!isDragging) return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>isDragging = false;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>try { btn.releasePointerCapture(pointerId); } catch(e){}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>container.removeEventListener('pointermove', onMove);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>container.removeEventListener('pointerup', finish);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>container.removeEventListener('pointercancel', finish);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const cx = ev.clientX, cy = ev.clientY;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const drop = document.elementFromPoint(cx, cy)?.closest('.dropzone');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (drop) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>placeButtonInZone(btn, drop);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>conceptArea.appendChild(btn);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>btn.style.opacity = '';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clone &amp;&amp; clone.remove();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (DEBUG) console.log('pointer finished at', cx, cy, 'dropped on', drop ? drop.getAttribute('aria-label') : 'none');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>container.addEventListener('pointermove', onMove);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>container.addEventListener('pointerup', finish);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>container.addEventListener('pointercancel', finish);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// habilitar pointer fallback en todos los draggables</p>
+<p class="p1"><span class="Apple-converted-space">  </span>draggables.forEach(d =&gt; enablePointerDrag(d));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (DEBUG) console.log('Pointer fallback enabled. isTouch:', isTouch());</p>
+<p class="p1">})();</p>
+<p class="p1">&lt;/script&gt;</p>
+</body>
+</html>
